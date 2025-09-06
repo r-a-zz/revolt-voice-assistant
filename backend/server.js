@@ -44,7 +44,7 @@ wss.on('connection', (ws) => {
 
       if (data.type === 'start_session') {
         model = genAI.getGenerativeModel({
-          model: 'gemini-2.5-flash-preview-native-audio-dialog',
+          model: 'gemini-1.5-flash',
           systemInstruction: SYSTEM_INSTRUCTION,
           generationConfig: {
             temperature: 0.7,
